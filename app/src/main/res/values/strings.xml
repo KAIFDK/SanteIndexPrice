@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sante-Price Index</string>
+    <string name="title_price_watch">Price Watch</string>
+    <string name="title_calculator">Calculator</string>
+    <string name="title_price_board">Price Board</string>
+    <string name="title_trends">Trends</string>
+    <string name="title_settings">Settings</string>
+
+    <!-- Calculator Strings -->
+    <string name="mandi_price_hint">Mandi Price (per kg)</string>
+    <string name="transport_cost_hint">Transport/Waste Cost (per kg)</string>
+    <string name="calculate_rrp">Calculate RRP</string>
+    <string name="rrp_result">Recommended Retail Price: ₹%s</string>
+    <string name="current_margin">Current Margin: %d%%</string>
+
+    <!-- Settings Strings -->
+    <string name="profit_margin_hint">Profit Margin (%)</string>
+    <string name="save_settings">Save Settings</string>
+
+    <!-- Price Board -->
+    <string name="rrp_label">TODAY\'S RRP</string>
+</resources>

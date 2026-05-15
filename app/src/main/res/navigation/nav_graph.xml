@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/navigation_price_watch">
+
+    <fragment
+        android:id="@+id/navigation_price_watch"
+        android:name="com.example.santepriceindex.ui.pricewatch.PriceWatchFragment"
+        android:label="@string/title_price_watch" />
+
+    <fragment
+        android:id="@+id/navigation_calculator"
+        android:name="com.example.santepriceindex.ui.calculator.CalculatorFragment"
+        android:label="@string/title_calculator">
+        <action
+            android:id="@+id/action_navigation_calculator_to_navigation_settings"
+            app:destination="@id/navigation_settings" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_price_board"
+        android:name="com.example.santepriceindex.ui.priceboard.PriceBoardFragment"
+        android:label="@string/title_price_board" />
+
+    <fragment
+        android:id="@+id/navigation_trends"
+        android:name="com.example.santepriceindex.ui.trends.TrendsFragment"
+        android:label="@string/title_trends" />
+
+    <fragment
+        android:id="@+id/navigation_settings"
+        android:name="com.example.santepriceindex.ui.settings.SettingsFragment"
+        android:label="@string/title_settings" />
+</navigation>
